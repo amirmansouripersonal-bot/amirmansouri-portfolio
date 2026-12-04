@@ -1,0 +1,498 @@
+ 
+ <!--$--><!--/$--> 
+<a class=skip-link>Skip to content 
+<header id=sidebar class=sidebar>
+ 
+<a class=brand>[IMG /assets/brand.webp][IMG /assets/monogram.webp] 
+<button class=side-toggle>
+  
+  </button> 
+ 
+<nav class=site-nav>
+ 
+  
+ Home  
+ 
+  
+ Products  
+ 
+  
+ Skills  
+ 
+  
+ Experiences  
+ 
+  
+ About  
+ 
+  
+ Certificates  
+ 
+  
+ Contact  </nav>
+ 
+ 
+ [IMG /assets/linkedin.webp] 
+ [IMG /assets/medium.webp] 
+ [IMG /assets/behance.webp] 
+ [IMG /assets/dribbble.webp]  
+<a class=resume-button>
+  
+ My Resume    </header>
+  
+<nav class=mobile-tabs>
+ 
+  
+ Home  
+ 
+  
+ Products  
+ 
+  
+ Skills  
+ 
+  
+ Experiences  </nav>
+<main id=main-content>
+<section id=home class=hero content-shell>
+ [IMG /assets/hero-pattern.svg]
+   
+<button class=hero-motion-control>
+  </button>
+ 
+ 
+<h1 id=name class=enter>Alireza Mehrvarz</h1>
+ Making complexity feel simple. 
+ Product Designer &amp; AI Product Builder 
+ |  B2B SaaS &amp; Enterprise Products 
+ |  Product Strategy &amp; Discovery 
+ |  UX Research, Interaction Design &amp; Design Systems 
+<a class=identity-links enter>
+ 
+  
+ [redacted-phone]  
+ 
+  
+ mehrvarzuiux@gmail.com  
+ 
+  
+ Tehran, Iran   
+ 
+<a class=primary-action>View selected work 
+<a class=secondary-action>
+  My résumé    
+ [IMG /assets/portrait.webp]   
+ 
+ 
+  4+ 
+ years of professional experience  
+  15 
+ selected digital projects    </section>
+<section id=products class=content-shell section>
+ 
+<h2 id=products-title class=section-title section-title--compact>A selection of digital products.</h2> 
+ 
+ 
+<button>
+  All</button>
+<button>
+  Mobile</button>
+<button>
+  Desktop</button>
+<button>
+  Research</button> 
+ 
+<button class=rail-button>
+  </button>
+<button class=rail-button>
+  </button>  
+  
+  
+ 
+<a class=project>
+<button class=project-button>
+ [IMG /assets/beatify.webp]
+ View project  
+ Beatify 
+ Product Design · Motion Design </button></article>
+<a class=project>
+<button class=project-button>
+ [IMG /assets/zarrin.webp]
+ View project  
+ Zarrin Gold 
+ Product Design · Accessibility </button></article>
+<a class=project>
+<button class=project-button>
+ [IMG /assets/health-dashboard.webp]
+ View project  
+ Health Dashboard 
+ Product Design · Graphic Design </button></article>
+<a class=project>
+<button class=project-button>
+ [IMG /assets/veyra.webp]
+ View project  
+ Veyra ERP 
+ Product Strategy · UX Research · Interaction Design </button></article>
+<a class=project>
+<button class=project-button>
+ [IMG /assets/escape-room.webp]
+ View project  
+ Escape Room 
+ Product Design · UX Research </button></article>
+<a class=project>
+<button class=project-button>
+ [IMG /assets/dr-click.webp]
+ View project  
+ Dr. Click 
+ Product Design · UX Research </button></article>
+<a class=project>
+<button class=project-button>
+ [IMG /assets/rahyaab.webp]
+ View project  
+ Rahyaab 
+ Branding · Product Design </button></article>
+<a class=project>
+<button class=project-button>
+ [IMG /assets/khat-rabt.webp]
+ View project  
+ Khat &amp; Rabt 
+ Product Design · Interaction Design </button></article>
+<a class=project>
+<button class=project-button>
+ [IMG /assets/carpaya.webp]
+ View project  
+ CarPaya 
+ Product Design · UX Research </button></article>
+<a class=project>
+<button class=project-button>
+ [IMG /assets/amlike.webp]
+ View project  
+ Amlike App 
+ Product Design · UX Research </button></article>
+<a class=project>
+<button class=project-button>
+ [IMG /assets/accommodation-research.webp]
+ View project  
+ Accommodation Booking Research 
+ UX Research </button></article>
+<a class=project>
+<button class=project-button>
+ [IMG /assets/octalysis.webp]
+ View project  
+ Octalysis Framework 
+ Product Design · Gamification </button></article>
+<a class=project>
+<button class=project-button>
+ [IMG /assets/selen.webp]
+ View project  
+ Selen App 
+ Branding · UI Design </button></article>
+<a class=project>
+<button class=project-button>
+ [IMG /assets/karen-web.webp]
+ View project  
+ Karen Web 
+ UI Design · Branding </button></article>
+<a class=project>
+<button class=project-button>
+ [IMG /assets/sport-kala.webp]
+ View project  
+ Sport Kala 
+ UI Design · Graphic Design </button></article> </section>
+<section id=skills class=content-shell section>
+ 
+<h2 id=skills-title class=section-title section-title--icon-sized>
+ 
+   Skills</h2>
+<button class=skill-motion-toggle>Show all skills</button> 
+ 
+ 
+<h3 id=skill-lane-1>Product strategy</h3>
+ 
+  
+<li>Product Discovery</li>
+<li>Product Strategy</li>
+<li>Product Thinking</li>
+<li>Product Analytics</li>
+<li>B2B Product Design</li>
+<li>Enterprise Product Design</li>
+<li>Gamification</li>    
+ 
+<h3 id=skill-tools>Tools</h3>
+ 
+  
+<li>[IMG /assets/figma.webp]
+ Figma </li>
+<li>[IMG /assets/maze.webp]
+ Maze </li>
+<li>[IMG /assets/miro.webp]
+ Miro </li>
+<li>[IMG /assets/jira.webp]
+ Jira </li>
+<li>[IMG /assets/hotjar.webp]
+ Hotjar </li>
+<li>[IMG /assets/clarity.webp]
+ Microsoft Clarity </li>
+<li>[IMG /assets/codex.webp]
+ Codex </li>
+<li>[IMG /assets/analytics.webp]
+ Google Analytics </li>
+<li>[IMG /assets/html-css-js.webp]
+ HTML, CSS &amp; JavaScript </li>
+<li>[IMG /assets/vscode.webp]
+ VS Code </li>    
+ 
+<h3 id=skill-lane-2>UX research</h3>
+ 
+  
+<li>UX Research</li>
+<li>Generative Research</li>
+<li>Qualitative Research</li>
+<li>Quantitative Research</li>
+<li>Evaluative Research</li>
+<li>Benchmarking &amp; Competitive Analysis</li>
+<li>Research Synthesis</li>
+<li>Personas</li>
+<li>User Journey Mapping</li>
+<li>Usability Testing</li>
+<li>AI-Assisted Research</li>    
+ 
+<h3 id=skill-lane-3>Interface design &amp; systems</h3>
+ 
+  
+<li>Information Architecture</li>
+<li>Interaction Design</li>
+<li>Wireframing</li>
+<li>Prototyping</li>
+<li>Accessibility</li>
+<li>Design Systems</li>
+<li>Figma Variables</li>
+<li>Design Tokens</li>
+<li>Component-Based Design</li>
+<li>SaaS Dashboard Design</li>
+<li>Complex Dashboard Design</li>
+<li>Data-Dense Interface Design</li>
+<li>Responsive Web Design</li>
+<li>Complex Web Application Design</li>
+<li>AI-Assisted Prototyping</li>    
+ 
+<h3 id=skill-lane-4>Delivery &amp; collaboration</h3>
+ 
+  
+<li>Design-to-Code Handoff</li>
+<li>Front-End Fundamentals</li>
+<li>AI-Assisted Development</li>
+<li>Agile Methodologies</li>
+<li>Cross-Functional Collaboration</li>
+<li>Ownership &amp; Accountability</li>
+<li>Continuous Learning</li>
+<li>Creative Problem Solving</li>
+<li>End-to-End Product Design</li>     </section>
+<section id=experience class=content-shell section>
+ 
+<h2 id=experience-title class=section-title section-title--compact>Experience.</h2> 
+ 
+<a class=company experience-row reveal>
+ [IMG /assets/rasam.webp]
+ 
+<h3>Rasam Innovation Agency</h3>
+ Hybrid    
+<li>
+<h4>Lead Product Designer</h4>
+ Aug 2026–present  
+<li>Shape strategy and discovery for a B2B ERP platform.</li>
+<li>Translate research into scalable enterprise workflows.</li>
+<li>Design and evolve reusable design system patterns across ERP modules.</li> </li>
+<li>
+<h4>Senior Product Designer</h4>
+ Jan 2025–Aug 2026  
+<li>Designed user-centered product experiences and conducted research to inform design decisions.</li>
+<li>Led redesigns focused on usability and engagement.</li> </li> </article>
+<a class=company experience-row reveal>
+ [IMG /assets/medimedia.webp]
+ 
+<h3>MediMedia</h3>
+ Part-time    
+<li>
+<h4>Senior Product Designer</h4>
+ Mar 2026–present  
+<li>Lead UX research for a B2B SaaS hospital information system.</li>
+<li>Define product strategy for complex healthcare workflows.</li>
+<li>Design scalable, data-dense interfaces with a consistent design system.</li> </li> </article>
+<a class=company experience-row reveal>
+ [IMG /assets/topchange.webp]
+ 
+<h3>TopChange</h3>
+ Full-time    
+<li>
+<h4>Product Designer</h4>
+ Nov 2024–Mar 2026  
+<li>Designed consumer fintech experiences for gold and digital assets, and a B2B dashboard for financial operations.</li>
+<li>Improved accessibility and usability through heuristic evaluation and evaluative research.</li> </li> </article>
+<a class=company experience-row reveal>
+ 
+  
+ 
+<h3>CarPaya</h3>
+ Part-time    
+<li>
+<h4>Product Designer</h4>
+ Oct 2023–Dec 2024  
+<li>Designed consumer automotive services with an emphasis on clear user journeys.</li>
+<li>Used competitive analysis, usability testing, and qualitative and quantitative data to guide design.</li> </li> </article>
+<a class=company experience-row reveal>
+ [IMG /assets/karashab.webp]
+ 
+<h3>Karashab, TCI Company</h3>
+ Jul 2023–Nov 2024    
+<li>
+<h4>Senior UX Designer</h4>
+ Jun 2024–Nov 2024 · Full-time  
+<li>Designed a B2B workforce management experience for fiber network operations.</li>
+<li>Improved operational workflows through interaction design, information architecture, and usability evaluation.</li> </li>
+<li>
+<h4>UX Designer</h4>
+ Jul 2023–Jun 2024 · Part-time  
+<li>Designed consumer experiences for buying and selling phone numbers.</li>
+<li>Improved navigation and accessibility through information architecture and usability testing.</li> </li> </article>
+<a class=company experience-row reveal>
+ [IMG /assets/idesign.webp]
+ 
+<h3>iDesign 3D Printer</h3>
+ Jul 2021–Oct 2023 · Hybrid    
+<li>
+<h4>UI/UX Designer</h4>
+ Feb 2022–Jul 2023  
+<li>Designed landing pages and product interfaces with clearer interactions and visual hierarchy.</li>
+<li>Created wireframes and prototypes to support iteration and stakeholder feedback.</li> </li>
+<li>
+<h4>SEO &amp; Digital Performance Analyst</h4>
+ Jul 2021–Jan 2022  
+<li>Analyzed user behavior and traffic with Google Analytics and Search Console.</li>
+<li>Applied data insights to improve search performance and conversion funnels.</li> </li> </article> </section>
+<section id=about class=content-shell section>
+ 
+<h2 id=about-title class=section-title>About me.</h2> 
+ 
+<a class=about-intro reveal>
+<h3>Profile</h3>
+ I’m a product designer with 4+ years of experience designing complex web and mobile products. I combine product strategy, UX research, interaction design, and design systems to turn user and business needs into clear, scalable experiences. </article>
+<a class=reveal>
+<h3>How I work</h3>
+ Research and data guide my work from discovery to delivery. I focus on usability, accessibility, and product outcomes, and use AI-assisted workflows to accelerate research, ideation, and prototyping. </article>
+<a class=reveal>
+<h3>Education &amp; languages</h3> 
+  Bachelor’s in Computer Engineering  Islamic Azad University · 2018–2022  
+  English &amp; German  English B2 · German A2   </article> </section>
+<section id=certificates class=section content-shell certificates>
+ 
+<h2 id=certificates-title class=section-title section-title--icon-sized>
+ 
+   Certificates</h2> 
+ 
+<a class=certificate reveal>
+<button class=certificate-button>
+ [IMG /assets/credential-amanj.webp] 
+ 
+ Product Design 
+ Amanj Academy 
+ 2025 · 58 hours  
+  </button></article>
+<a class=certificate reveal>
+<button class=certificate-button>
+ [IMG /assets/credential-hamrah.webp] 
+ 
+ Advanced User Research 
+ MCI Academy / Hamrah Academy 
+ 2026 · A+ grade  
+  </button></article>
+<a class=certificate reveal>
+<button class=certificate-button>
+ [IMG /assets/credential-reforge.webp] 
+ 
+ Reforge Product Strategy 
+ Maktabkhooneh 
+ 2026 · Course completion  
+  </button></article>
+<a class=certificate reveal>
+<button class=certificate-button>
+ [IMG /assets/credential-inverse.webp] 
+ 
+ Product Design Management 
+ Inverse School 
+ 2025 · A grade  
+  </button></article>
+<a class=certificate reveal>
+<button class=certificate-button>
+ [IMG /assets/credential-inverse.webp] 
+ 
+ UX | User Research 
+ Inverse School 
+ 2025 · B grade  
+  </button></article>
+<a class=certificate reveal>
+<button class=certificate-button>
+ [IMG /assets/credential-inverse.webp] 
+ 
+ Comprehensive UI &amp; UX 
+ Inverse School 
+ 2025 · A grade  
+  </button></article>
+<a class=certificate reveal>
+<button class=certificate-button>
+ [IMG /assets/credential-inverse.webp] 
+ 
+ Gamification Design 
+ Inverse School 
+ Professional course  
+  </button></article>
+<a class=certificate reveal>
+<button class=certificate-button>
+ [IMG /assets/credential-tehran.webp] 
+ 
+ UI Specialist 
+ Tehran Institute of Technology 
+ 2023 · 45 hours  
+  </button></article>
+<a class=certificate reveal>
+<button class=certificate-button>
+ [IMG /assets/credential-tehran.webp] 
+ 
+ UI/UX Design 
+ Tehran Institute of Technology 
+ 2022 · 30 hours  
+  </button></article>
+<a class=certificate reveal>
+<button class=certificate-button>
+ [IMG /assets/credential-tehran.webp] 
+ 
+ SEO 
+ Tehran Institute of Technology 
+ Professional course  
+  </button></article>
+<a class=certificate reveal>
+<button class=certificate-button>
+ [IMG /assets/credential-tehran.webp] 
+ 
+ Front-end Fundamentals for Designers 
+ Tehran Institute of Technology 
+ Professional course  
+  </button></article> </section>
+<section id=contact class=contact-section>
+ 
+<h2 id=contact-title class=footer-title reveal>Let’s talk product.</h2>
+ 
+<a class=contact-email>mehrvarzuiux@gmail.com 
+<a class=contact-phone>[redacted-phone] 
+ Tehran, Iran 
+<button class=copy-email>
+  
+ Copy email </button>
+    
+<footer class=site-footer content-shell reveal>
+ Alireza Mehrvarz · Product Designer 
+ Back to top </footer></section></main> 
+  
+<button class=dialog-close>
+  </button> 
+    <!--$--><!--/$-->  

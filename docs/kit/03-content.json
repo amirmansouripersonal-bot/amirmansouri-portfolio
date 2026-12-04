@@ -1,0 +1,194 @@
+{
+  "person": {
+    "name": {
+      "fa": "امیر منصوری",
+      "en": "Amir Mansouri"
+    },
+    "email": "amirmansouri.personal@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/amirmansouri80",
+    "talentaz": "https://my.talentaz.app",
+    "github": null,
+    "phone": null
+  },
+  "stats": [
+    {
+      "value": 30,
+      "unit": "%",
+      "label": {
+        "fa": "رشد فروش سرویس تاکسی",
+        "en": "taxi service sales growth"
+      },
+      "source": "TomanCash"
+    },
+    {
+      "value": 20,
+      "unit": "%",
+      "label": {
+        "fa": "رشد فروش بلیت پرواز",
+        "en": "flight ticket sales growth"
+      },
+      "source": "TomanCash"
+    },
+    {
+      "value": 10,
+      "unit": "%",
+      "label": {
+        "fa": "بهبود نرخ تبدیل قیف رزرو پرواز",
+        "en": "flight booking funnel conversion improvement"
+      },
+      "source": "TomanCash"
+    },
+    {
+      "value": 60,
+      "unit": "%",
+      "label": {
+        "fa": "رشد عملکرد فروش",
+        "en": "sales performance growth"
+      },
+      "source": "Academy Hamrah Aval"
+    }
+  ],
+  "projects": [
+    {
+      "id": "talentaz",
+      "featured": true,
+      "categories": [
+        "startup",
+        "education",
+        "product"
+      ],
+      "title": {
+        "fa": "تلنتاز",
+        "en": "Talentaz"
+      },
+      "role": {
+        "fa": "هم‌بنیان‌گذار",
+        "en": "Co-founder"
+      },
+      "period": null,
+      "url": "https://my.talentaz.app",
+      "tags": [
+        "Product Management",
+        "Competency Assessment",
+        "EdTech"
+      ]
+    },
+    {
+      "id": "tomancash",
+      "categories": [
+        "product",
+        "business"
+      ],
+      "title": {
+        "fa": "TomanCash — رشد فروش و قیف رزرو",
+        "en": "TomanCash — sales growth & booking funnel"
+      },
+      "role": {
+        "fa": "مدیر محصول",
+        "en": "Product Manager"
+      },
+      "period": "2026-08/present",
+      "url": null,
+      "tags": [
+        "Product Management",
+        "Funnel Optimization",
+        "Analytics"
+      ]
+    },
+    {
+      "id": "hamrah-academy",
+      "categories": [
+        "education",
+        "business"
+      ],
+      "title": {
+        "fa": "آکادمی همراه اول — سامانهٔ آموزش مبتنی بر شایستگی",
+        "en": "Academy Hamrah Aval — competency-based training system"
+      },
+      "role": {
+        "fa": "مدیر Business School",
+        "en": "Business School Manager"
+      },
+      "period": "2025-11/present",
+      "url": null,
+      "tags": [
+        "Competency-based Training",
+        "Curriculum Design",
+        "Performance Management"
+      ]
+    },
+    {
+      "id": "pm-bootcamp",
+      "categories": [
+        "product"
+      ],
+      "title": {
+        "fa": "بوت‌کمپ مدیریت محصول همراه اول",
+        "en": "Hamrah Aval Product Management Bootcamp"
+      },
+      "role": {
+        "fa": "شرکت‌کننده — رتبهٔ ۲",
+        "en": "Participant — 2nd place"
+      },
+      "period": "2025-05/2025-08",
+      "url": null,
+      "tags": [
+        "Product Vision",
+        "Roadmap",
+        "Jira",
+        "A/B Testing"
+      ]
+    },
+    {
+      "id": "sbu-program",
+      "categories": [
+        "education"
+      ],
+      "title": {
+        "fa": "طراحی برنامهٔ جدید — دانشگاه شهید بهشتی",
+        "en": "Designing a New Program — Shahid Beheshti University"
+      },
+      "role": {
+        "fa": "طراح برنامه (پروژه)",
+        "en": "Program designer (project)"
+      },
+      "period": "2025-01/2025-06",
+      "url": null,
+      "tags": [
+        "Curriculum Design",
+        "Benchmarking",
+        "Stakeholder Management"
+      ]
+    },
+    {
+      "id": "amirebazar",
+      "categories": [
+        "business"
+      ],
+      "title": {
+        "fa": "آمیرِ‌بازار — آژانس دیجیتال مارکتینگ",
+        "en": "Amirebazar — Digital Marketing Agency"
+      },
+      "role": {
+        "fa": "بنیان‌گذار و مدیر",
+        "en": "Founder & Manager"
+      },
+      "period": "2023-10/2024-10",
+      "url": null,
+      "tags": [
+        "Digital Marketing",
+        "WordPress",
+        "UI/UX",
+        "Team Management"
+      ]
+    }
+  ],
+  "todo": [
+    "github url",
+    "city",
+    "project periods/links for talentaz",
+    "tomancash public link/confidentiality",
+    "resume pdf without phone",
+    "domain"
+  ]
+}
